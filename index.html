@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Geanlen Amorin Katipunan, BS Information Technology student.">
+  <title>Geanlen Katipunan | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">GK<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">BS Information Technology · 4th Year</p>
+        <h1>Hello, I'm <span>Geanlen Katipunan.</span></h1>
+        <p class="hero-text">I am a fourth-year Information Technology student at West Visayas State University – Lambunao Campus. I enjoy learning new things about technology, especially web development, programming, and creating useful projects. During my studies, I have gained knowledge and experience through different activities, school requirements, and group projects. I have also developed skills in problem-solving, critical thinking, teamwork, and communication. 
+          <br>This portfolio contains some of the projects and activities I have completed throughout my college journey. It reflects my learning, hard work, and the skills I have developed as an IT student. I created this portfolio to showcase what I can do, share my experiences, and continue improving my abilities. As I prepare for future career opportunities, I hope to apply what I have learned, gain more experience, and grow as an IT professional.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View My Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Portfolio introduction">
+        <div class="monogram">GK</div>
+        <p>Learning · Creating · Improving</p>
+        <span>Information Technology</span>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+    <div class="about-container">
+
+        <div class="about-text">
+            <span class="section-label">A LITTLE ABOUT ME</span>
+            <h2>About Me</h2>
+
+            <p>
+                I am Geanlen Amorin Katipunan, a fourth-year Bachelor of Science
+                in Information Technology student at West Visayas State
+                University – Lambunao Campus. Through my academic activities
+                and projects, I have developed skills in web development,
+                programming, teamwork, and problem-solving. I am eager to
+                apply the knowledge and skills I have gained to real-world
+                opportunities, contribute to future projects, and continue
+                learning and growing as an IT professional.
+            </p>
+        </div>
+
+        <div class="about-image">
+            <img src="assets/profile.PNG" alt="Geanlen Katipunan">
+        </div>
+
+    </div>
+</section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">What I have been learning</p>
+          <h2>Technical Skills</h2>
+        </div>
+        <div class="skill-groups">
+          <article class="skill-card">
+            <h3>Web Development</h3>
+            <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span></div>
+          </article>
+          <article class="skill-card">
+            <h3>Database</h3>
+            <div class="tags"><span>MySQL</span><span>MariaDB</span></div>
+          </article>
+          <article class="skill-card">
+            <h3>Tools & Technologies</h3>
+            <div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>ESP32</span><span>IoT Sensors</span></div>
+          </article>
+          <article class="skill-card">
+            <h3>Critical Thinking</h3>
+            <div class="tags">
+              <span>Mathematics</span>
+              <span>Logical Reasoning</span>
+              <span>Problem-Solving</span>
+              <span>Analytical Thinking</span>
+            </div>
+</article>
+        </div>
+        <p class="small-note">These are technologies I have used or studied in my coursework and projects.</p>
+      </div>
+      
+      
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">Selected school work</p>
+        <h2>My Projects</h2>
+        <p class="section-intro">Here are three projects I have worked on as part of my learning in Information Technology.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="assets/ecosort-bins.png" alt="ECOSORT prototype with three waste bins" loading="lazy">
+          <div class="project-content">
+            <p class="project-type">Capstone Project</p>
+            <h3>ECOSORT</h3>
+            <p>ECOSORT is a prototype waste-sorting system that uses inductive and capacitive sensors to classify materials as Metal, Plastic, or Other. It uses an ESP32, sensors, a conveyor, and actuators to help direct items into the correct bins.</p>
+            <div class="tags"><span>ESP32</span><span>IoT</span><span>Sensors</span><span>Web System</span></div>
+            <p class="project-note">My capstone work also includes Barangay and MENRO web systems for monitoring and waste collection management.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/barangay-portal.png" alt="Barangay Environmental Management System login page" loading="lazy">
+          <div class="project-content">
+            <p class="project-type">Capstone Web System</p>
+            <h3>Barangay Environmental Management System</h3>
+            <p>This portal is part of ECOSORT. It provides a Barangay login interface for accessing the environmental management system, where authorized users can monitor waste information and system activity.</p>
+            <div class="tags"><span>Web Development</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/cinemaconnect.png" alt="CinemaConnect movie listing and ticket booking website" loading="lazy">
+          <div class="project-content">
+            <p class="project-type">Web Development Project</p>
+            <h3>CinemaConnect</h3>
+            <p>CinemaConnect is a movie ticket booking website. It displays available movies and provides navigation for pending bookings, confirmed tickets, and account information.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Web Design</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section open-source-section">
+      <div class="container open-source">
+        <div>
+          <p class="eyebrow">CIT 240 · Open Source Programming</p>
+          <h2>Learning Through Practice</h2>
+          <p>My coursework has helped me practice building web pages, organizing project files, and using Git and GitHub to manage code. I have also gained experience in HTML, CSS, JavaScript, and creating simple websites. Through our school activities and hands-on projects, I have learned how to work with others, solve problems, and turn ideas into working projects. <br>One of my major experiences is working on our ECOSORT capstone project, which combines sensors, a physical device, and web-based systems to help improve waste segregation and management. These experiences have helped me improve my technical skills, become more confident, and understand how technology can be used to solve real-world problems. I am continuing to develop my knowledge and skills as I prepare for future opportunities in the IT industry.</p>
+        </div>
+        <a class="btn primary" href="https://github.com/geanlen05" target="_blank" rel="noopener">Visit My GitHub</a>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">Let's connect</p>
+        <h2>Contact</h2>
+      </div>
+      <p>If you would like to know more about my projects or connect with me, you can reach me through email or GitHub.</p>
+      <div class="contact-links">
+        <a href="mailto:katipunangeanlen@gmail.com">
+          ✉ Send Me an Email
+        </a>
+
+        <a href="https://github.com/geanlen05" target="_blank">
+          GitHub Profile
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Geanlen Amorin Katipunan</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
